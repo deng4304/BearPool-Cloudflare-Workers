@@ -1,0 +1,12 @@
+{
+  "name": "bear-pool-game",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "check": "wrangler deploy --dry-run",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "wrangler": "4.176.0"
+  }
+}

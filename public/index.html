@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>双熊台球 · 休闲黑八</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="decor" aria-hidden="true"></div>
+<header>
+  <h1><img src="mark.svg" alt="">双熊台球<i></i></h1>
+  <nav>
+    <button id="lan" class="gold"><i data-i="wifi"></i><span>好友对战</span></button>
+    <button id="audio" title="关闭音效"></button>
+    <button id="rules" title="游戏规则"><i data-i="help"></i></button>
+    <button id="full" title="全屏"><i data-i="full"></i></button>
+  </nav>
+</header>
+<main>
+  <section id="scores">
+    <div class="player"><button class="bear" title="更换蜜糖头像"></button><div class="info"><div class="name">蜜糖<small></small></div><div class="rack"></div></div></div>
+    <div id="vs">VS</div>
+    <div class="player"><button class="bear" title="更换可可头像"></button><div class="info"><div class="name">可可<small></small></div><div class="rack"></div></div></div>
+  </section>
+  <div id="board">
+    <canvas id="cloth" width="2240" height="1240"></canvas>
+    <canvas id="game" width="2880" height="1240" aria-label="台球桌，点击或拖动瞄准，左右键微调"></canvas>
+    <div id="notice" role="status" hidden></div>
+  </div>
+  <section id="bar">
+    <div class="aim"><button title="向左微调" id="minus"><i data-i="left"></i></button><span><i data-i="aim"></i>瞄准</span><button title="向右微调" id="plus"><i data-i="right"></i></button></div>
+    <b></b>
+    <div class="power"><label for="power">力度</label><input type="range" id="power" min="1" max="100" value="80"><output>80%</output></div>
+    <button id="strike"><i data-i="cue"></i>击球</button>
+    <button id="reset" title="重新开局"><i data-i="reset"></i></button>
+  </section>
+  <footer><i data-i="mouse"></i><span id="tips">点击或拖动球桌瞄准</span><em>·</em><span id="keytip">按空格键击球</span></footer>
+</main>
+<dialog><div id="panel"></div><button id="close" title="关闭"><i data-i="close"></i></button></dialog>
+<input type="file" accept="image/png,image/jpeg,image/webp" id="upload" hidden>
+<script src="pool.js"></script><script src="art.js"></script><script src="qr.js"></script><script src="game.js"></script>
+</body></html>
